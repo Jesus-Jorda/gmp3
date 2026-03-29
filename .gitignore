@@ -1,0 +1,94 @@
+# Unity Ignore Files
+# Ignore all local changes to files
+[Ll]ibrary/
+[Cc]ache/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Tt]emp/
+[Tt]mp/
+.utmp/
+*.swp
+*.swo
+*~
+
+# Visual Studio / MonoDevelop generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Test Results
+nunit-result*.xml
+
+# Gradle / AndroidStudio / IDE generated files
+/[Ll]ibrary/
+/.vs/
+/.vscode/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Assets/AssetStoreTools*
+*.apk
+*.unitypackage
+
+# Rider
+.idea/
+*.sln.iml
+*.sw?
+
+# Mac DS Store
+.DS_Store
+
+# Build artifacts and IL2CPP output
+mobil/
+il2cppOutput/
+**/il2cppOutput/
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# User-specific files
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Ignore specific build directories
+/Temp/*
+/Logs/*
+/Library/*
+/obj/*
+
+# Ignore large binary files
+*.dll
+*.pdb
+*.mdb
+*.so
+*.dylib
+
+# Keep only essential project files
+!Assets/
+!ProjectSettings/
+!Packages/
+!README.md
+!.gitignore
